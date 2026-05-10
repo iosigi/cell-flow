@@ -3,6 +3,7 @@ import { defineConfig as defineVitestConfig } from 'vitest/config'
 import vue from '@vitejs/plugin-vue'
 
 const viteConfig = defineConfig({
+  base: '/cell-flow/',
   plugins: [vue()],
 })
 
